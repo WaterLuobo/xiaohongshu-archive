@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的笔记档案</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f6f6f3;
+      color: #292929;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    header {
+      padding: 24px 7%;
+      border-bottom: 1px solid #e8e8e3;
+      background: #fff;
+    }
+    .brand {
+      font-size: 19px;
+      font-weight: 650;
+      letter-spacing: 1px;
+    }
+    main {
+      max-width: 900px;
+      margin: 75px auto;
+      padding: 0 24px;
+    }
+    .eyebrow {
+      color: #999;
+      font-size: 12px;
+      letter-spacing: 3px;
+    }
+    h1 {
+      margin: 18px 0;
+      font-size: clamp(32px, 6vw, 48px);
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .intro {
+      color: #777;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+    .panel {
+      margin-top: 55px;
+      padding: 38px;
+      background: #fff;
+      border: 1px solid #ecece7;
+      border-radius: 12px;
+    }
+    .panel h2 {
+      margin-top: 0;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .empty {
+      padding: 45px 10px;
+      text-align: center;
+      color: #999;
+      line-height: 2;
+    }
+    .empty strong {
+      display: block;
+      margin-bottom: 8px;
+      color: #555;
+      font-size: 17px;
+      font-weight: 500;
+    }
+    footer {
+      margin-top: 80px;
+      color: #aaa;
+      font-size: 12px;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      main { margin: 48px auto; }
+      .panel { padding: 24px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">我的笔记档案</div>
+  </header>
+
+  <main>
+    <div class="eyebrow">PERSONAL ARCHIVE</div>
+    <h1>收藏值得留下的内容。</h1>
+    <p class="intro">
+      一个属于自己的笔记归档空间。<br>
+      保存灵感、记录想法，让有价值的内容可以被长期阅读和检索。
+    </p>
+
+    <section class="panel">
+      <h2>我的笔记</h2>
+      <div class="empty">
+        <strong>归档空间已经准备好了</strong>
+        目前还没有保存笔记。<br>
+        下一步，我们将逐步建立笔记导入和保存功能。
+      </div>
+    </section>
+
+    <footer>
+      Personal Note Archive · 个人笔记档案
+    </footer>
+  </main>
+</body>
+</html>
